@@ -1,0 +1,33 @@
+78098b89c88a74ebe8c20117b8754620
+::res://::1796541900
+icon.svg::CompressedTexture2D::1706079747112486078::1796541896::1796541901::1::::<><><>0<>0<>5b7eee61deed2cff2ba25e5e6113c0b4<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
+README.md::TextFile::-1::1796541768::0::1::::<><><>0<>0<><>::
+::res://Archived_Projects/::1796541767
+::res://models/::1796541776
+CubeRoom.fbx::PackedScene::4321022096433512734::1796541775::1796541903::1::::<><><>0<>0<>461c5af714e2661dd82eafcc1d285cb0<>res://.godot/imported/CubeRoom.fbx-666a23273a54527aac24fcd018e05173.scn::uid://6dph30so26f4::::res://models/CubeRoom_2.png<>uid://lwefft122kx8::::res://models/CubeRoom_1.png<>uid://dj6j6u2yitl2i::::res://models/CubeRoom_0.png
+CubeRoom.obj::Mesh::3598578396428322360::1796541775::1796541902::1::::<><><>0<>0<>a6ca1c54010c470f2f88054393651929<>res://.godot/imported/CubeRoom.obj-e326efef54cf7e2e5592c6b4099d05a6.mesh<*>res://.godot/imported/CubeRoom.obj-e326efef54cf7e2e5592c6b4099d05a6.mesh::uid://71on0ddjbloo::::res://models/floortexture.png<>uid://cpy27hnokdr50::::res://models/texture.png<>uid://bpqhmxn0i0utq::::res://models/pyramidtexture.png
+Enemy_Horror.gltf::PackedScene::5972828760672358873::1796541775::1796541903::1::::<><><>0<>0<>77c2e558cf1f67bbcf5e8b03c8764937<>res://.godot/imported/Enemy_Horror.gltf-2f0d165c53d80e59cb9274ec8f3439e8.scn::uid://bsr0ijcnto6p7::::res://models/Enemy_Horror_0.png<>uid://bfqa4uy4jdpeb::::res://models/Enemy_Horror_1.png<>uid://cfi3qa6went82::::res://models/Enemy_Horror_2.png
+floortexture.png::CompressedTexture2D::2300591389108637262::1796541775::1796541908::1::::<><><>0<>0<>0a27297026bcec42dfba620de588543f<>res://.godot/imported/floortexture.png-ce58c6c49738967fb51825254a1e356a.s3tc.ctex::
+horror_mech.gltf::PackedScene::4215231113350282508::1796541775::1796541902::1::::<><><>0<>0<>e0080dd66865b99e65d9dc8c6b5a535f<>res://.godot/imported/horror_mech.gltf-68627ed62d02f1a7dba1ecfc2a182b7a.scn::uid://du63q60yuv4vd::::res://models/horror_mech_0.png
+Kiwi.gltf::PackedScene::4667345210361012433::1796541775::1796541902::1::::<><><>0<>0<>96d97b787644fdb4e1655f2dc2a37956<>res://.godot/imported/Kiwi.gltf-e5f3317d5d583e288983c934da959912.scn::uid://dc1r5t10uyrgc::::res://models/Kiwi_0.png
+pyramidtexture.png::CompressedTexture2D::3472731060071860622::1796541776::1796541908::1::::<><><>0<>0<>ae372c9a1bc3eea6d7dc87cfdd7aad68<>res://.godot/imported/pyramidtexture.png-56dd757c0d36506fc53485ac36c97f9f.s3tc.ctex::
+Kiwi_0.png::CompressedTexture2D::7354400361927241906::1796541902::1796541906::1::::<><><>0<>0<>00f9950249ae5559f3e9c6625de2f1d1<>res://.godot/imported/Kiwi_0.png-e1ccbe507411de76324cdb1c73b7eb6e.s3tc.ctex::
+horror_mech_0.png::CompressedTexture2D::8628764950677744617::1796541902::1796541906::1::::<><><>0<>0<>5c614599b218589e6feedf5afffbf572<>res://.godot/imported/horror_mech_0.png-da992139efa74731a11637ab0b7a03f6.s3tc.ctex::
+Enemy_Horror_0.png::CompressedTexture2D::3686446978583498586::1796541903::1796541906::1::::<><><>0<>0<>046f3eb8b0f8cfe4ab6e3d585fc6d40c<>res://.godot/imported/Enemy_Horror_0.png-de69e0f50bdfc004b8b2ea6428574ad1.s3tc.ctex::
+Enemy_Horror_1.png::CompressedTexture2D::2770447822843559949::1796541903::1796541906::1::::<><><>0<>0<>74eb3a54550a1e7cd4021c945be3e7d6<>res://.godot/imported/Enemy_Horror_1.png-d8412a6d3c6be4d0d09c195a7801cdda.s3tc.ctex::
+Enemy_Horror_2.png::CompressedTexture2D::5142029305003177201::1796541903::1796541906::1::::<><><>0<>0<>17427a6c1dcd6c18d181d14a084156b2<>res://.godot/imported/Enemy_Horror_2.png-d6023fae3d2580355d6227881a55adc2.s3tc.ctex::
+CubeRoom_0.png::CompressedTexture2D::7855560260022021026::1796541903::1796541906::1::::<><><>0<>0<>8c36a206366b2e0999d60a1ec6f6ac89<>res://.godot/imported/CubeRoom_0.png-56396aeb303a04b7ebaf9dd723bb5198.s3tc.ctex::
+CubeRoom_1.png::CompressedTexture2D::817745680734771935::1796541903::1796541906::1::::<><><>0<>0<>da4a9915a2245bb6416997696ed65d62<>res://.godot/imported/CubeRoom_1.png-7804aeb9002e60311c81030c0db0b935.s3tc.ctex::
+CubeRoom_2.png::CompressedTexture2D::2182972051601572475::1796541903::1796541906::1::::<><><>0<>0<>f98da285335a0cf285ed7aa9db68f074<>res://.godot/imported/CubeRoom_2.png-2ee14c24df13b060a66200463270125f.s3tc.ctex::
+texture-kiwi-box.png::CompressedTexture2D::2138549860595743447::1796541776::1796541902::1::::<><><>0<>0<>2f6587c2ced6d640689c5dcb4f655517<>res://.godot/imported/texture-kiwi-box.png-8677796c5f10d4bfb75623100526e5af.ctex::
+texture-kiwi.png::CompressedTexture2D::3785214216803134769::1796541776::1796541902::1::::<><><>0<>0<>4bd7f10f395f147ddb11bd10f286a432<>res://.godot/imported/texture-kiwi.png-40670f187a01d5857d0c0e564b49fc1b.ctex::
+texture.png::CompressedTexture2D::5876915980659280017::1796541776::1796541908::1::::<><><>0<>0<>89bc2c7c2d7c507b1a0a997f195c7afd<>res://.godot/imported/texture.png-0fc5fbb9aadfc4530cb9dbc77528bc2b.s3tc.ctex::
+texture_body.png::CompressedTexture2D::4620082318271792983::1796541776::1796541902::1::::<><><>0<>0<>ac976ea50cc443461d70113a14b2e161<>res://.godot/imported/texture_body.png-46265a52bb20e64148f1863a729e34a5.ctex::
+texture_entire.png::CompressedTexture2D::2984073898453054393::1796541776::1796541902::1::::<><><>0<>0<>f6fdb21ec9cfbb8e9c63ada7689e11ec<>res://.godot/imported/texture_entire.png-c9623924cac5b8bf14c019e9deed7089.ctex::
+texture_leg.png::CompressedTexture2D::4978769953437583073::1796541776::1796541902::1::::<><><>0<>0<>8f7e24bb2b67a43df741cc31a84ea90e<>res://.godot/imported/texture_leg.png-3476c2feb99aa9928e57f0c0f08a2ed8.ctex::
+texture_spin_door.png::CompressedTexture2D::8644336837410076722::1796541776::1796541902::1::::<><><>0<>0<>1688a94c82ac74884c81bd65bcdae0a2<>res://.godot/imported/texture_spin_door.png-99cdfa8bc57b3a696b72e2e0ccc8b90e.ctex::
+texture_torus.png::CompressedTexture2D::4640746721576612700::1796541776::1796541901::1::::<><><>0<>0<>a64104abd86c7d621f38b21ff841a418<>res://.godot/imported/texture_torus.png-3b0ed17396dbb1bf30b819d4fc89856c.ctex::
+texture_torus_halo.png::CompressedTexture2D::7965309903124337926::1796541776::1796541901::1::::<><><>0<>0<>c5c31047641f2ce4b4929e96fafb8c7a<>res://.godot/imported/texture_torus_halo.png-7c8651628508a40386834bdac769fcd1.ctex::
+::res://multiple_examples_in_one_project/::1796541857
+::res://Official Demos/::1796541768
+::res://Official Demos/3d_navmesh/::1796541768
