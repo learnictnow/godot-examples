@@ -1,0 +1,67 @@
+[gd_scene format=3 uid="uid://cwgk6ul4rnoyd"]
+
+[ext_resource type="Script" uid="uid://cpfqtqdao1afm" path="res://Player/player.gd" id="1_l8h54"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_2tml3"]
+shading_mode = 0
+albedo_color = Color(0.4554479, 0.25052407, 0.19841689, 1)
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_ostoq"]
+material = SubResource("StandardMaterial3D_2tml3")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_wyn4e"]
+shading_mode = 0
+albedo_color = Color(0, 0, 0, 1)
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_ajtct"]
+material = SubResource("StandardMaterial3D_wyn4e")
+radius = 0.1
+height = 0.75
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ketxm"]
+shading_mode = 0
+albedo_color = Color(0.75657356, 0.46439016, 0.3920112, 1)
+
+[sub_resource type="SphereMesh" id="SphereMesh_ostoq"]
+material = SubResource("StandardMaterial3D_ketxm")
+radius = 0.6
+height = 1.1
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_loq3h"]
+shading_mode = 0
+
+[sub_resource type="SphereMesh" id="SphereMesh_ajtct"]
+material = SubResource("StandardMaterial3D_loq3h")
+radius = 0.1
+height = 0.2
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_ajtct"]
+
+[node name="Player" type="CharacterBody3D" unique_id=1017394506]
+script = ExtResource("1_l8h54")
+
+[node name="Body" type="MeshInstance3D" parent="." unique_id=1711017052]
+mesh = SubResource("CapsuleMesh_ostoq")
+
+[node name="Arm" type="MeshInstance3D" parent="Body" unique_id=324619747]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5, 0, 0)
+mesh = SubResource("CapsuleMesh_ajtct")
+
+[node name="Arm2" type="MeshInstance3D" parent="Body" unique_id=577131921]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5, 0, 0)
+mesh = SubResource("CapsuleMesh_ajtct")
+
+[node name="Head" type="MeshInstance3D" parent="Body" unique_id=582799177]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.75, 0)
+mesh = SubResource("SphereMesh_ostoq")
+
+[node name="Eye" type="MeshInstance3D" parent="Body/Head" unique_id=1403819447]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.3, 0.19999999, -0.5)
+mesh = SubResource("SphereMesh_ajtct")
+
+[node name="Eye2" type="MeshInstance3D" parent="Body/Head" unique_id=851320296]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.3, 0.2, -0.5)
+mesh = SubResource("SphereMesh_ajtct")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=375859850]
+shape = SubResource("CapsuleShape3D_ajtct")

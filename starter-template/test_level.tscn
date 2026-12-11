@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://cxiv0aia87a7f"]
+
+[ext_resource type="PackedScene" uid="uid://cwgk6ul4rnoyd" path="res://Player/player.tscn" id="1_gojnm"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ostoq"]
+shading_mode = 0
+albedo_color = Color(6.617978e-08, 0.19532195, 0.021016039, 1)
+
+[node name="TestLevel" type="Node3D" unique_id=517877249]
+
+[node name="CSGBox3D" type="CSGBox3D" parent="." unique_id=209748770]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 2, -5)
+use_collision = true
+size = Vector3(50, 0.2, 50)
+material = SubResource("StandardMaterial3D_ostoq")
+
+[node name="Player" parent="." unique_id=1017394506 instance=ExtResource("1_gojnm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.4321804, 3.1, 7.7627516)
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=674566599]
+transform = Transform3D(1, 0, 0, 0, 0.49999997, 0.86602545, 0, -0.86602545, 0.49999997, 0, 24, 20)
